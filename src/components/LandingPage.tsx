@@ -463,8 +463,8 @@ export function LandingPage() {
               viewport={{ once: true }}
               className="mt-16 p-10 lg:p-12 rounded-[3.5rem] bg-white border border-zinc-200 shadow-2xl max-w-5xl mx-auto"
             >
-              <h5 className="font-black text-zinc-900 mb-10 text-xl tracking-tight uppercase border-b border-zinc-100 pb-5 text-center">Facilidade no Pagamento:</h5>
-              <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+              <h5 className="font-black text-zinc-900 mb-10 text-2xl tracking-tight uppercase border-b border-zinc-100 pb-5 text-center w-full">Facilidade no Pagamento:</h5>
+              <div className="flex flex-wrap justify-center gap-6">
                 {data.logistics.paymentMethods.map(method => {
                   const getIcon = (m: string) => {
                     const low = m.toLowerCase();
